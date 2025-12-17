@@ -1,0 +1,10 @@
+.todo-container{
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+}
+.todo-list{
+    list-style-type: none;
+    padding: 0;
+    background-color: lime;
+}
