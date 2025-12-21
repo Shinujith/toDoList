@@ -1,10 +1,65 @@
 .todo-container{
+    background:#E43636;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    padding: 20px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-color: aqua;
+    border-radius: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+}
+.title{
+    color: white;
+    text-align:left;
+    font-size: 24px;
+    margin: 10px 0 20px 20px;
+}
+.todo-input-container{
+gap: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+margin: 0 auto;
+}
+.todo-Input{
+    outline: none;
+    border-radius: 8px; 
+    border: none;
+    padding: 10px;
+    width: 250px;
+    background-color: #FEF3E2;
+}
+.todo-btn{
+padding: 10px;
+border-radius: 8px; 
+border: none;
+background-color: #FEF3E2;
 }
 .todo-list{
-    list-style-type: none;
-    padding: 0;
-    background-color: lime;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 450px;
+}
+.todo-list-div{
+    color: #FEF3E2;
+    outline: 1px solid #FEF3E2;
+    padding: 0px 14px;
+    border-radius: 50px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+.todo-list-div p{
+    font-size: 20px;
+    text-shadow:1px 0px 2px black;
 }

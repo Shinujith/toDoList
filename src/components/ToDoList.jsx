@@ -15,24 +15,25 @@ const ToDoList = () => {
 
   return (
     <div className="todo-container">
+      <h1 className="title">Todo</h1>
       <form onSubmit={handlesubmit}>
-        <div>
+        <div className="todo-input-container">
         <input
           type="text"
           placeholder="Add a new task"
           value={value}
-          name="todo-Input"
+          className="todo-Input"
           onChange={(e) => setValue(e.target.value)}
         />
           
-        <button type="submit" name="todo-btn">
+        <button type="submit" className="todo-btn">
           Add Task
         </button>
         </div>
       </form>
       <div className="todo-list">
         {items.map((items, index) => (
-          <p key={index}>{items}</p>
+          <div className="todo-list-div"><p key={index}>{items}</p></div>
         ))}
       </div>
     </div>
