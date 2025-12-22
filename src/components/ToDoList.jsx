@@ -13,6 +13,10 @@ const ToDoList = () => {
     }
   };
 
+  const handleDelete = (indexToDelete) => {
+    setItems(items.filter((_, index) => index !== indexToDelete));
+  };
+
   return (
     <div className="todo-container">
       <h1 className="title">Todo</h1>
@@ -32,8 +36,13 @@ const ToDoList = () => {
         </div>
       </form>
       <div className="todo-list">
-        {items.map((items, index) => (
-          <div className="todo-list-div"><p key={index}>{items}</p></div>
+        {items.map((item, index) => (
+          <div className="todo-list-div" key={index}>
+            <p>{item}</p>
+            <button className="delete-btn" onClick={() => handleDelete(index)}>
+              Delete
+            </button>
+          </div>
         ))}
       </div>
     </div>
